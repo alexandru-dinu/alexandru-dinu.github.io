@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Essay on Alexandru Dinu</title>
+    <link>https://alexandru-dinu.github.io/tags/essay/</link>
+    <description>Recent content in Essay on Alexandru Dinu</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://alexandru-dinu.github.io/tags/essay/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>On Note Taking</title>
+      <link>https://alexandru-dinu.github.io/posts/on_note_taking/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexandru-dinu.github.io/posts/on_note_taking/</guid>
+      <description>&lt;p&gt;Is it possible to have &lt;em&gt;too many tools&lt;/em&gt; that accomplish a particular thing and yet to use them all?&lt;/p&gt;&#xA;&lt;p&gt;I am sucker for note taking.&#xA;I’ve been through a whirlwind of apps and systems (OneNote, Evernote, Notion, Org-mode, Obsidian etc.) but nothing really sticked.&#xA;I’ve moved my notes from one system to another, did semi-manual conversion between formats for many times.&#xA;Nothing sticked quite like Obsidian and I’ve been using it since 2020-2021.&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On Work</title>
+      <link>https://alexandru-dinu.github.io/posts/on_work/</link>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://alexandru-dinu.github.io/posts/on_work/</guid>
+      <description>&lt;p&gt;People, especially leadership, appreciate clarity more than lots of technical work. If you present a simpler result in a way that makes sense and is understood by the audience, this is a bigger win than presenting lots of results that may confuse the audience.&lt;/p&gt;&#xA;&lt;p&gt;With seniority, you operate with &lt;em&gt;decisions&lt;/em&gt; and &lt;em&gt;responsibility&lt;/em&gt;. Your job is to instill clarity. As a data science leader in a small team, I have to cater to 2 groups, which differ in how they see value:&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On Unsolved Problems</title>
+      <link>https://alexandru-dinu.github.io/posts/on_unsolved_problems/</link>
+      <pubDate>Mon, 05 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://alexandru-dinu.github.io/posts/on_unsolved_problems/</guid>
+      <description>&lt;h1 id=&#34;intro&#34;&gt;&#xA;  Intro&#xA;  &lt;a class=&#34;heading-link&#34; href=&#34;#intro&#34;&gt;&#xA;    &lt;i class=&#34;fa-solid fa-link&#34; aria-hidden=&#34;true&#34; title=&#34;Link to heading&#34;&gt;&lt;/i&gt;&#xA;    &lt;span class=&#34;sr-only&#34;&gt;Link to heading&lt;/span&gt;&#xA;  &lt;/a&gt;&#xA;&lt;/h1&gt;&#xA;&lt;p&gt;There are numerous unsolved and seemingly easy problems in mathematics, for instance:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Collatz_conjecture&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Collatz conjecture&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://en.wikipedia.org/wiki/Goldbach%27s_conjecture&#34;  class=&#34;external-link&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Goldbach conjecture&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Is there a &lt;strong&gt;fundamental limitation&lt;/strong&gt; of our language (be it English or Mathematics) that prevents us from finding a proof to these problems?&lt;/p&gt;&#xA;&lt;p&gt;Can it be the case that mathematics does not &lt;em&gt;currently&lt;/em&gt; contain the necessary tools to be able to express one possible proof?&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
