@@ -19,4 +19,12 @@ I realized that I don’t have to find a *one-size-fits-all* solution for everyt
 This has been a recurring trope in how I’ve been organizing my life:\
 have a problem (or use case) → find a solution → overthink because what if I don’t account for use cases X,Y,Z → don’t stick with the original solution.
 
-So I said *enough* and learned to embrace tools for different purposes and just use them.
+So I said *enough* and learned to embrace tools for different purposes and just use them:
+
+- *Obsidian* for personal knowledge, research notes, references, inbox etc.
+- *Google Keep* for shared post-it-like notes.
+- *Apple Reminders* for personal todos.
+  I find the app better than Google Keep because I can set the date-time and tags.
+- *Apple Notes* mainly for mobile notes, drafts, thoughts during vacations.
+- [*Dinkus*](https://dinkus.textualize.io/) for writing on this blog.
+  It allows me to separate the backend site scaffolding from the actual content.
