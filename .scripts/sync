@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+
+green() {
+    echo -e "$(tput setaf 2)$(tput bold)>>> $1$(tput sgr0)"
+}
+
+branch="main"
+commit_message="sync @ $(date +"%y-%m-%d %H:%M:%S")"
+
+if [ -z "$(git status --porcelain)" ]; then
+    green "cwd is clean, just pull changes"
+    git pull --rebase origin $branch && exit 0
+fi
+
+if [ ! -z "$(git fetch --dry-run 2>&1)" ]; then
+    green "stashing and pulling first"
+    git stash && git pull --rebase origin $branch && git stash pop || exit 1
+fi
+
+green "adding changes"
+git add . && git commit -m "$commit_message" && git push origin $branch || exit 1

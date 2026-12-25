@@ -13,3 +13,14 @@ The whole album feels like it could be part of [AFX’s Analord series](https://
 
 I haven’t found any other music from Hiamoto, but in the last hours I’ve been refreshing their Bandcamp page I see new cover and background photos.
 I’ll surely keep an eye on them!
+
+Electronic albums I enjoy, in no particular order:
+
+- *Kraftwerk* - 3-D (The Catalogue)
+- *Boards of Canada -* In A Beautiful Place Out In The Country
+- *Moderat* - Moderat (1st album)
+- *Moderat* - Live
+- *AFX* - Analord (series)
+- *Benga* - Diary Of An Afro Warrior
+- *Barker* - Utility
+- *Autechre* - Amber
