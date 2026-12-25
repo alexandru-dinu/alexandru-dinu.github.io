@@ -10412,7 +10412,8 @@ readers do not read off random characters that represent icons */
 
 html {
   box-sizing: border-box;
-  font-size: 62.5%; }
+  font-size: 62.5%;
+  scrollbar-gutter: stable both-edges; }
 
 body {
   color: #212121;
@@ -10742,6 +10743,14 @@ figure {
       font-weight: 700; }
       .list ul li .title:hover, .list ul li .title:focus {
         color: #1565c0; }
+    .list ul li .draft {
+      color: white;
+      vertical-align: middle;
+      font-size: 1rem;
+      margin-left: 0.5rem;
+      background-color: #2a9d8f;
+      padding: 0.5rem;
+      border-radius: 1rem; }
 
 @media only screen and (min-width: 768.1px) {
   .list ul:not(.pagination) li {
@@ -10918,6 +10927,8 @@ figure {
       .navigation .navigation-list .navigation-item span {
         margin-left: 1rem;
         margin-right: 1rem; }
+      .navigation .navigation-list .navigation-item.active > a, .navigation .navigation-list .navigation-item.ancestor > a {
+        color: #1565c0; }
     @media only screen and (max-width: 768px) {
       .navigation .navigation-list .separator {
         display: none; } }

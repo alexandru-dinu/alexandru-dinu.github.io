@@ -188,6 +188,9 @@ body.colorscheme-dark .navigation a:hover, body.colorscheme-dark .navigation a:f
   body.colorscheme-dark .navigation .navigation-list .menu-separator {
     border-top: 2px solid #dadada; } }
 
+body.colorscheme-dark .navigation .navigation-list .navigation-item.active > a, body.colorscheme-dark .navigation .navigation-list .navigation-item.ancestor > a {
+  color: #42a5f5; }
+
 @media only screen and (max-width: 768px) {
   body.colorscheme-dark .navigation #menu-toggle:checked + label > i {
     color: #424242; } }
@@ -216,6 +219,10 @@ body.colorscheme-dark .navigation .menu-button i:hover, body.colorscheme-dark .n
 @media only screen and (prefers-color-scheme: dark) and (max-width: 768px) {
   body.colorscheme-auto .navigation .navigation-list .menu-separator {
     border-top: 2px solid #dadada; } }
+
+@media (prefers-color-scheme: dark) {
+  body.colorscheme-auto .navigation .navigation-list .navigation-item.active > a, body.colorscheme-auto .navigation .navigation-list .navigation-item.ancestor > a {
+    color: #42a5f5; } }
 
 @media only screen and (prefers-color-scheme: dark) and (max-width: 768px) {
   body.colorscheme-auto .navigation #menu-toggle:checked + label > i {
