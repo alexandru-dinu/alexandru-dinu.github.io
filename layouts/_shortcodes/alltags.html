@@ -1,0 +1,7 @@
+<div style="border-left: 4px solid; padding: 0.5rem 1rem; margin-bottom: 2rem;">
+  <strong>Tags:</strong>
+  {{ range $i, $t := site.Taxonomies.tags.Alphabetical -}}
+    {{ if $i }}, {{ end -}}
+    <a href="{{ $t.Page.RelPermalink }}">{{ $t.Page.LinkTitle }}</a> ({{ $t.Count }})
+  {{- end }}
+</div>

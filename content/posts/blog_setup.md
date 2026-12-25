@@ -1,9 +1,9 @@
-+++
-title = "Blog Setup"
-date = "2025-09-19"
-draft = false
-tags = ["how-to"]
-+++
+---
+title: "Blog Setup"
+date: 2025-09-19
+draft: false
+tags: how-to
+---
 
 # Setup
 
