@@ -12,7 +12,7 @@ image := "ghcr.io/gohugoio/hugo:v0.150.0"
         $@
 
 serve:
-    just run server --source /src --bind 0.0.0.0 --poll 500ms
+    just run server --disableFastRender --source /src --bind 0.0.0.0 --poll 500ms
 
 build:
     just run build --source /src
